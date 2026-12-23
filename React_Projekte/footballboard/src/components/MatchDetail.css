@@ -1,0 +1,56 @@
+.match-overlay {
+    position: fixed;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.5);
+    backdrop-filter: blur(3px);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 1000;
+}
+
+.match-detail {
+    background: white;
+    width: 400px;
+    max-width: 90%;
+    padding: 25px;
+    border-radius: 15px;
+    border-top: 6px solid #720229;
+    box-shadow: 0 10px 40px rgba(0, 0, 0, 0.25);
+}
+
+.match-detail h2 {
+    color: #720229;
+    text-align: center;
+    margin-top: 0;
+}
+
+.match-detail h3 {
+
+    color: black;
+    text-align: center;
+    padding: 5px;
+}
+
+.match-detail p {
+    color: #444;
+    padding: 12px 0;
+    margin: 0;
+    border-bottom: 1px solid #eee;
+}
+
+.match-detail button {
+    width: 100%;
+    padding: 12px;
+    margin-top: 20px;
+    background: #720229;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-size: 15px;
+    cursor: pointer;
+}
+
+.match-detail button:hover {
+    background: #a31545;
+}

@@ -8,5 +8,8 @@ export interface Match{
     league: string;
     time?: string;
     status: MatchStatus;
+
+    stadium?: string;
+    referee?: string;
 }
 

@@ -12,3 +12,16 @@
     background-color: #f0dce3;
     Cursor: pointer;
 }
+
+
+.favorite-button {
+    background: none;
+    border: none;
+    font-size: 28px;
+    color: #e5ad19;
+    cursor: pointer;
+}
+
+.favorite-button:hover {
+    transform: scale(1.2);
+}

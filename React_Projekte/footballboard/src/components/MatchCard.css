@@ -1,0 +1,49 @@
+.match-card {
+    background-color: white;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.1);
+    cursor: pointer;
+}
+
+.card-header {
+    background-color: #720229;
+    color: white;
+    padding: 10px 15px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.card-teams {
+    text-align: center;
+    padding: 20px;
+}
+
+.card-teams span {
+    color: gray;
+}
+
+.card-footer {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px;
+    border-top: 1px solid #ddd;
+}
+
+.match-card:hover {
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+}
+
+.favorite-button {
+    background: none;
+    border: none;
+    font-size: 28px;
+    color: #e5ad19;
+    cursor: pointer;
+}
+
+.favorite-button:hover {
+    transform: scale(1.2);
+}
